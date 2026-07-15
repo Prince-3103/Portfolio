@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ============================================================
+       EDIT ME: change the title to your name
+       ============================================================ -->
+  <title>Prince — Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name, Computer Science student." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Animated background blobs -->
+  <div class="bg-blobs" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">&lt;/&gt; <span>Prince</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-inner reveal">
+      <p class="hero-hi">Hi there, I'm</p>
+      <!-- EDIT ME: your name -->
+      <h1 class="hero-name">Prince</h1>
+      <h2 class="hero-role">
+        <span class="typed" id="typed"></span><span class="cursor">|</span>
+      </h2>
+      <p class="hero-desc">
+        <!-- EDIT ME: your degree, branch and year -->
+        Computer Science student (3rd Year) who loves turning ideas into
+        clean, working code. Building things for the web and sharpening my
+        fundamentals with Java &amp; C++.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+      </div>
+      <div class="hero-socials">
+        <!-- EDIT ME: your real links -->
+        <a href="https://github.com/Prince-3103" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/prince-kumar-04b443367/" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:p2577430@gmail.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down">▾</a>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section class="section" id="about">
+    <h2 class="section-title reveal"><span>01.</span> About Me</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <!-- EDIT ME -->
+        <p>
+          <strong>Computer Science (Cyber Security) student </strong>passionate about building modern web applications with JavaScript while continuously expanding my knowledge in cybersecurity.
+        </p>
+        <p>
+          Right now I'm focused on <strong>web development</strong> with HTML,
+          CSS and JavaScript, while strengthening my problem-solving with
+          <strong>Java</strong> and <strong>C++</strong>. When I'm not coding
+          you'll find me exploring new tech.
+        </p>
+        <ul class="about-facts">
+          <li><span>🎓</span> B.Tech — Computer Science</li>
+          <li><span>📅</span> 3rd Year (Class of 2028)</li>
+          <li><span>📍</span> India</li>
+          <li><span>⚡</span> Open to internships &amp; collabs</li>
+        </ul>
+      </div>
+      <div class="about-card reveal">
+        <div class="code-window">
+          <div class="code-dots"><span></span><span></span><span></span></div>
+          <pre><code><span class="c-key">const</span> <span class="c-var">student</span> = {
+  name: <span class="c-str">'Prince'</span>,
+  year: <span class="c-num">3</span>,
+  learning: [<span class="c-str">'CyberSecurity'</span>, <span class="c-str">'Web'</span>],
+  code: [<span class="c-str">'JS'</span>, <span class="c-str">'Java'</span>, <span class="c-str">'C++'</span>],
+  coffee: <span class="c-key">true</span>,
+};</code></pre>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <h2 class="section-title reveal"><span>02.</span> Skills</h2>
+    <div class="skills-grid">
+      <div class="skill reveal" style="--d:0s">
+        <div class="skill-top"><span>HTML5</span><em>90%</em></div>
+        <div class="bar"><i style="--w:90%"></i></div>
+      </div>
+      <div class="skill reveal" style="--d:.08s">
+        <div class="skill-top"><span>CSS3</span><em>85%</em></div>
+        <div class="bar"><i style="--w:85%"></i></div>
+      </div>
+      <div class="skill reveal" style="--d:.16s">
+        <div class="skill-top"><span>JavaScript</span><em>80%</em></div>
+        <div class="bar"><i style="--w:80%"></i></div>
+      </div>
+      <div class="skill reveal" style="--d:.24s">
+        <div class="skill-top"><span>Java</span><em>75%</em></div>
+        <div class="bar"><i style="--w:75%"></i></div>
+      </div>
+      <div class="skill reveal" style="--d:.32s">
+        <div class="skill-top"><span>C++</span><em>70%</em></div>
+        <div class="bar"><i style="--w:70%"></i></div>
+      </div>
+      <div class="skill reveal" style="--d:.4s">
+        <div class="skill-top"><span>Git &amp; GitHub</span><em>70%</em></div>
+        <div class="bar"><i style="--w:70%"></i></div>
+      </div>
+    </div>
+
+    <div class="chips reveal">
+      <span>Responsive Design</span>
+      <span>DOM Manipulation</span>
+      <span>OOP</span>
+      <span>Data Structures</span>
+      <span>Problem Solving</span>
+      <span>VS Code</span>
+    </div>
+  </section>
+
+  <!-- ===================== PROJECTS ===================== -->
+  <section class="section" id="projects">
+    <h2 class="section-title reveal"><span>03.</span> Projects</h2>
+    <div class="projects-grid">
+      <article class="project reveal">
+        <div class="project-top">
+          <span class="folder">📁</span>
+          <div class="project-links">
+            <a href="https://github.com/Prince-3103/Kanban-Board" target="_blank" rel="noopener">Code</a>
+            <a href="https://prince-3103.github.io/Kanban-Board/" target="_blank" rel="noopener">Live</a>
+          </div>
+        </div>
+        <h3>Kanban Board</h3>
+        <p>A Kanban Board built with Vanilla JavaScript featuring drag-and-drop task management, dynamic task counters, reusable functions, modal-based task creation, and local storage persistence.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-top">
+          <span class="folder">📁</span>
+          <div class="project-links">
+            <a href="https://github.com/Prince-3103/ecomerce-clone" target="_blank" rel="noopener">Code</a>
+            <a href="https://prince-3103.github.io/ecomerce-clone/" target="_blank" rel="noopener">Live</a>
+          </div>
+        </div>
+        <h3>Ecomerce Clone</h3>
+        <p>A modern e-commerce frontend inspired by Amazon, developed using HTML, CSS, and JavaScript with responsive design, dynamic cart management, and interactive shopping features.</p>
+        <div class="tags"><span>JavaScript</span><span>HTML</span><span>CSS</span></div>
+      </article>
+
+      <article class="project reveal">
+        <div class="project-top">
+          <span class="folder">📁</span>
+          <div class="project-links">
+            <a href="https://github.com/Prince-3103/Rock-paper-scissor-game" target="_blank" rel="noopener">Code</a>
+            <a href="https://prince-3103.github.io/Rock-paper-scissor-game/" target="_blank" rel="noopener">Live</a>
+          </div>
+        </div>
+        <h3>Rock Paper Scissors game</h3>
+        <p>A responsive Rock Paper Scissors game developed using HTML, CSS, and JavaScript with dynamic gameplay, score persistence, and interactive animations.</p>
+        <div class="tags"><span>JavaScript</span><span>Responsive-design</span></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section class="section" id="contact">
+    <h2 class="section-title reveal"><span>04.</span> Get In Touch</h2>
+    <p class="contact-lead reveal">
+      I'm always open to new opportunities, projects, or just a good chat.
+      Drop me a message and I'll get back to you!
+    </p>
+    <form class="contact-form reveal" id="contactForm" novalidate>
+      <div class="field">
+        <input type="text" id="name" required placeholder=" " />
+        <label for="name">Your Name</label>
+      </div>
+      <div class="field">
+        <input type="email" id="email" required placeholder=" " />
+        <label for="email">Your Email</label>
+      </div>
+      <div class="field">
+        <textarea id="message" rows="4" required placeholder=" "></textarea>
+        <label for="message">Your Message</label>
+      </div>
+      <button type="submit" class="btn btn-primary">Send Message</button>
+      <p class="form-note" id="formNote"></p>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>Built with 💙 using HTML, CSS &amp; JavaScript</p>
+    <p class="footer-sm">© <span id="year"></span> Prince. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
